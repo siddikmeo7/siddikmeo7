@@ -1,259 +1,264 @@
-# 👋 Hey, I'm Abubakr Mirzozoda
+# \<img src="[https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif](https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif)" width="30"> Hey, I'm Abubakr Mirzozoda!
 
-### Computer Science Student | Software Developer | Entrepreneur | English Teacher
+\<h3 align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=850&lines=Computer+Science+Student+%F0%9F%8E%93;Software+Developer+%F0%9F%92%BB;Aspiring+Full-Stack+Engineer+%E2%9A%A1;Entrepreneur+%F0%9F%9A%80;English+Teacher+%F0%9F%8C%8D;Building+Ideas+Into+Reality](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=700\&size=24\&duration=3000\&pause=800\&color=38BDF8\&center=true\&vCenter=true\&width=850\&lines=Computer+Science+Student+%F0%9F%8E%93;Software+Developer+%F0%9F%92%BB;Aspiring+Full-Stack+Engineer+%E2%9A%A1;Entrepreneur+%F0%9F%9A%80;English+Teacher+%F0%9F%8C%8D;Building+Ideas+Into+Reality)!" />
+\</h3>
 
 \<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&lines=Computer+Science+Student;Aspiring+Full-Stack+Developer;Entrepreneur+%26+Problem+Solver;Building+Ideas+Into+Real+Products](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=23\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=750\&lines=Computer+Science+Student;Aspiring+Full-Stack+Developer;Entrepreneur+%26+Problem+Solver;Building+Ideas+Into+Real+Products)" alt="Typing SVG" />
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=siddikmeo7&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge](https://komarev.com/ghpvc/?username=siddikmeo7\&label=PROFILE+VIEWS\&color=0e75b6\&style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/github/followers/siddikmeo7?label=FOLLOWERS&style=for-the-badge&color=blue](https://img.shields.io/github/followers/siddikmeo7?label=FOLLOWERS\&style=for-the-badge\&color=blue)" />
+&#x20; \<img src="[https://img.shields.io/badge/STATUS-LEARNING%20%26%20BUILDING-8A2BE2?style=for-the-badge](https://img.shields.io/badge/STATUS-LEARNING%20%26%20BUILDING-8A2BE2?style=for-the-badge)" />
+\</p>
+
+---
+
+## 🌌 About Me
+
+\<img align="right" width="260" src="[https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)" />
+
+I'm **Mirzozoda Abubakr Nuriddin**, a Computer Science and Technology student at **Hubei University of Technology (HBUT)** in Wuhan, China 🇨🇳.
+
+Originally from Dushanbe, Tajikistan 🇹🇯, I combine technology, education, and entrepreneurship.
+
+- 🎓 Bachelor's student in Computer Science.
+- 💻 Aspiring Full-Stack Developer.
+- 🚀 Entrepreneur and founder of ChinaTradeCA.
+- 🌍 English teacher with approximately 4 years of teaching experience.
+- 🇨🇳 Living and studying in China.
+- 🏆 Hubei Provincial Partial Scholarship recipient.
+- 🧠 Passionate about problem-solving and building products.
+
+**My philosophy:** Learn continuously. Build practically. Think globally.
+
+---
+
+## ⚡ My Tech Universe
+
+### 💻 Programming Languages
+
+\<p align="center">
+&#x20; \<a href="[https://www.python.org/](https://www.python.org/)">\<img src="[https://skillicons.dev/icons?i=python](https://skillicons.dev/icons?i=python)" width="65" title="Python"/>\</a>
+&#x20; \<a href="[https://www.java.com/](https://www.java.com/)">\<img src="[https://skillicons.dev/icons?i=java](https://skillicons.dev/icons?i=java)" width="65" title="Java"/>\</a>
+&#x20; \<a href="[https://isocpp.org/](https://isocpp.org/)">\<img src="[https://skillicons.dev/icons?i=cpp](https://skillicons.dev/icons?i=cpp)" width="65" title="C++"/>\</a>
+&#x20; \<a href="[https://developer.mozilla.org/en-US/docs/Web/HTML](https://developer.mozilla.org/en-US/docs/Web/HTML)">\<img src="[https://skillicons.dev/icons?i=html](https://skillicons.dev/icons?i=html)" width="65" title="HTML5"/>\</a>
+&#x20; \<a href="[https://developer.mozilla.org/en-US/docs/Web/CSS](https://developer.mozilla.org/en-US/docs/Web/CSS)">\<img src="[https://skillicons.dev/icons?i=css](https://skillicons.dev/icons?i=css)" width="65" title="CSS3"/>\</a>
+&#x20; \<a href="[https://developer.mozilla.org/en-US/docs/Web/JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript)">\<img src="[https://skillicons.dev/icons?i=js](https://skillicons.dev/icons?i=js)" width="65" title="JavaScript"/>\</a>
+\</p>
+
+### 🛠️ Frameworks, Tools & Technologies
+
+\<p align="center">
+&#x20; \<a href="[https://www.djangoproject.com/](https://www.djangoproject.com/)">\<img src="[https://skillicons.dev/icons?i=django](https://skillicons.dev/icons?i=django)" width="65" title="Django"/>\</a>
+&#x20; \<a href="[https://git-scm.com/](https://git-scm.com/)">\<img src="[https://skillicons.dev/icons?i=git](https://skillicons.dev/icons?i=git)" width="65" title="Git"/>\</a>
+&#x20; \<a href="[https://github.com/](https://github.com/)">\<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" width="65" title="GitHub"/>\</a>
+&#x20; \<a href="[https://code.visualstudio.com/](https://code.visualstudio.com/)">\<img src="[https://skillicons.dev/icons?i=vscode](https://skillicons.dev/icons?i=vscode)" width="65" title="VS Code"/>\</a>
+&#x20; \<a href="[https://www.jetbrains.com/idea/](https://www.jetbrains.com/idea/)">\<img src="[https://skillicons.dev/icons?i=idea](https://skillicons.dev/icons?i=idea)" width="65" title="IntelliJ IDEA"/>\</a>
+&#x20; \<a href="[https://www.linux.org/](https://www.linux.org/)">\<img src="[https://skillicons.dev/icons?i=linux](https://skillicons.dev/icons?i=linux)" width="65" title="Linux"/>\</a>
 \</p>
 
 \<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Location-Wuhan%2C%20China-red?style=for-the-badge&logo=googlemaps&logoColor=white](https://img.shields.io/badge/Location-Wuhan%2C%20China-red?style=for-the-badge\&logo=googlemaps\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/University-HBUT-blue?style=for-the-badge](https://img.shields.io/badge/University-HBUT-blue?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Focus-Computer%20Science-purple?style=for-the-badge](https://img.shields.io/badge/Focus-Computer%20Science-purple?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-ED8B00?style=flat-square\&logo=openjdk\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white](https://img.shields.io/badge/C++-00599C?style=flat-square\&logo=cplusplus\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white](https://img.shields.io/badge/Django-092E20?style=flat-square\&logo=django\&logoColor=white)"/>
 \</p>
 
 ---
 
-## 🚀 About Me
+## 🎓 Education & Academic Journey
 
-I'm **Mirzozoda Abubakr Nuriddin**, a Computer Science and Technology undergraduate student at **Hubei University of Technology (HBUT)** in Wuhan, China.
+\<details>
+\<summary>\<b>🇨🇳 Hubei University of Technology (HBUT)\</b> | Bachelor of Computer Science\</summary>
 
-Originally from Dushanbe, Tajikistan, I'm passionate about technology, software development, entrepreneurship, international communication, and building solutions that create real value.
+- Location: Wuhan, Hubei, China
+- Period: 2026 – Present
+- Major: Computer Science and Technology
+- Instruction language: English
+- Achievement: Hubei Provincial Partial Scholarship
 
-My journey combines technology, education, and business. I enjoy learning new technologies, developing software projects, teaching English, exploring different cultures, and connecting people across countries.
+\</details>
 
-Currently, I'm focused on developing my skills in software engineering and working toward becoming a professional **Full-Stack Developer**.
+\<details>
+\<summary>\<b>🇨🇳 Jiangxi Science and Technology Normal University\</b> | Chinese Language Program\</summary>
 
-### 🎯 My Goals
-
-- Build useful and scalable software applications.
-- Become a professional Full-Stack Software Engineer.
-- Develop my own technology products and startups.
-- Expand my entrepreneurial activities internationally.
-- Combine technology, education, and international business.
-- Continuously improve my technical and communication skills.
-
----
-
-## 💻 Technical Skills
-
-### Programming Languages
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=python,java,cpp,html,css,js](https://skillicons.dev/icons?i=python,java,cpp,html,css,js)" /> \</p>
-
-| Technology | Focus                               |
-| ---------- | ----------------------------------- |
-| Python     | Programming and backend development |
-| Java       | Object-oriented programming         |
-| C++        | Programming fundamentals            |
-| HTML5      | Web structure                       |
-| CSS3       | Web design and responsive layouts   |
-| JavaScript | Frontend development                |
-
-### Frameworks & Tools
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=django,git,github,vscode,idea,linux](https://skillicons.dev/icons?i=django,git,github,vscode,idea,linux)" /> \</p>
-
-- **Backend:** Django, Python
-- **Frontend:** HTML, CSS, JavaScript
-- **Development Tools:** IntelliJ IDEA, Visual Studio Code
-- **Version Control:** Git and GitHub
-- **Other Interests:** Full-Stack Development, REST APIs, Database Systems, Software Engineering
-
-*I'm continuously expanding my technical stack and improving my practical development experience.*
-
----
-
-## 🎓 Education
-
-### Hubei University of Technology (HBUT)
-
-**Bachelor's Degree in Computer Science and Technology**
-
-📍 Wuhan, Hubei, China
-📅 2026 – Present
-🌐 Language of Instruction: English
-
-- International undergraduate student.
-- Recipient of the **Hubei Provincial Partial Scholarship**.
-- Studying computer science, programming, and software engineering.
-
-### Jiangxi Science and Technology Normal University
-
-**Chinese Language Program**
-
-📍 Nanchang, Jiangxi, China
-
-- Completed a one-year Chinese language and preparatory study program.
-- Developed practical Mandarin communication skills.
+- Location: Nanchang, Jiangxi, China
+- Completed a one-year Chinese language and preparatory program.
 - Received a program completion diploma/certificate.
 
-### SoftClub Academy
+\</details>
 
-**Programming Education**
+\<details>
+\<summary>\<b>💻 SoftClub Academy\</b> | Programming Education\</summary>
 
-📍 Dushanbe, Tajikistan
+- Location: Dushanbe, Tajikistan
+- Approximately 7–8 months of programming education.
+- Developed foundational programming and technical skills.
 
-- Completed approximately 7–8 months of programming education.
-- Developed foundational programming and software development skills.
+\</details>
 
-### Secondary Education
+\<details>
+\<summary>\<b>🏫 Secondary Education\</b> | Tajikistan\</summary>
 
-**High School Graduate – Tajikistan**
-
-📅 Graduated: 2025
-
+- Graduated in 2025.
 - Academic performance: Approximately 4.7/5.
-- Participated in academic competitions and extracurricular educational activities.
+
+\</details>
 
 ---
 
 ## 🏆 Achievements & Certificates
 
-### Academic Achievements
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/🥇\_1st_Place-School_English_Olympiad-gold?style=for-the-badge](https://img.shields.io/badge/🥇_1st_Place-School_English_Olympiad-gold?style=for-the-badge)"/>
+&#x20; \<img src="[https://img.shields.io/badge/🥈\_2nd_Place-Globus_English_Olympiad-blue?style=for-the-badge](https://img.shields.io/badge/🥈_2nd_Place-Globus_English_Olympiad-blue?style=for-the-badge)"/>
+&#x20; \<img src="[https://img.shields.io/badge/🥈\_2nd_Place-Dushanbe_Hackathon-purple?style=for-the-badge](https://img.shields.io/badge/🥈_2nd_Place-Dushanbe_Hackathon-purple?style=for-the-badge)"/>
+\</p>
 
-- 🥇 First Place – School English Olympiad.
-- 🥈 Second Place – District-level English Olympiad organized by Globus.
-- 🥇🥈🥉 Multiple placements in English language competitions.
-- 🥈 Second Place – Dushanbe Hackathon, with a team-developed Hospital Management System designed to help doctors manage hospital-related processes.
-
-### Certificates & Professional Development
-
-- Multiple English language certificates and diplomas.
-- Programming education certificate from SoftClub Academy.
-- Chinese language program completion diploma/certificate from Jiangxi Science and Technology Normal University.
+- 🥇 First place in a school English Olympiad.
+- 🥈 Second place in the district-level Globus English Olympiad.
+- 🏅 Multiple placements in English language competitions.
+- 🥈 Second place at a Dushanbe Hackathon with a team-developed Hospital Management System.
+- 📜 Multiple English language certificates and diplomas.
+- 📜 SoftClub Academy programming education certificate.
+- 📜 Chinese language program completion diploma/certificate.
 
 ---
 
-## 🛠️ Projects & Development
+## 🚀 Featured Projects
 
-I believe the best way to learn programming is by building real projects.
+### 01. BarakatCRM
 
-Here are some of the projects I'm developing and exploring:
+**Business Management & CRM System**
 
-### 1. BarakatCRM
+A CRM application focused on customer relationships and business management.
 
-**CRM & Business Management System**
+- Dashboard and business management functionality.
+- Customer management workflows.
+- Exploring subscription payment integration.
 
-A CRM project focused on business management and customer relationship workflows.
+🔗 [GitHub Repository](https://github.com/siddikmeo7/BarakatCRM)
 
-- Business-oriented application development.
-- Dashboard and management functionality.
-- Exploring payment subscription integration.
+### 02. Farom
 
-🔗 [View Repository](https://github.com/siddikmeo7/BarakatCRM)
+**Django Web Development**
 
-### 2. Pong Game
+A web development project built while exploring Python and Django.
 
-**JavaScript / HTML Game Development**
+- Backend development.
+- Web application architecture.
+- User interface development.
 
-A browser-based Pong game featuring:
+### 03. Pong Game
 
-- Start, pause, restart, and end controls.
+**Interactive Browser Game**
+
+- Start, pause, restart, and end functionality.
 - Score and record tracking.
-- Game settings.
-- Interactive gameplay.
+- Game settings and interactive gameplay.
 
-### 3. Java Learning Projects
+### 04. Java Learning Projects
 
 **Object-Oriented Programming**
 
-A collection of Java exercises and projects created while learning:
-
-- Java fundamentals.
-- Classes and objects.
-- Methods and variables.
-- User input and program logic.
-- Problem-solving.
-
-### 4. Django Web Development
-
-**Backend Development**
-
-Exploring Django through practical web application development, including the Farom project.
+A collection of exercises and practical projects covering Java fundamentals, classes, objects, methods, and problem-solving.
 
 ---
 
 ## 💼 Experience & Entrepreneurship
 
-### English Language Teacher
+### 🌍 English Language Teacher
 
-**Tajikistan | Teaching Experience**
+**Approximately 4 Years of Teaching Experience**
 
-Approximately four years of teaching experience across educational institutions and private lessons.
+- Worked with educational institutions in Tajikistan.
+- Provided private English lessons.
+- Taught grammar, vocabulary, and conversational English.
+- Helped students improve speaking confidence and communication skills.
 
-Areas of teaching:
+### 🚀 ChinaTradeCA
 
-- English grammar.
-- Conversational English.
-- Vocabulary development.
-- Speaking confidence.
-- Practical communication.
-
-### Founder / Entrepreneur – ChinaTradeCA
+**Founder / Entrepreneur**
 
 An international sourcing and trade initiative connecting Chinese suppliers with customers in Tajikistan and Central Asia.
 
-My activities include:
-
-- Finding Chinese manufacturers and suppliers.
-- Product sourcing and price research.
-- Supplier communication.
-- Product inspection and quality checks.
+- Chinese supplier research.
+- Product sourcing and price negotiations.
+- Factory and wholesale market communication.
+- Product quality and quantity checks.
 - International trade and logistics coordination.
 
-My long-term ambition is to build successful businesses that connect international markets.
-
 ---
 
-## 🌍 Languages
-
-| Language           | Proficiency      |
-| ------------------ | ---------------- |
-| Tajik              | Native           |
-| Russian            | C2 / Near-native |
-| English            | Advanced         |
-| Chinese (Mandarin) | HSK 4            |
-
-I'm especially interested in international communication, language learning, and cultural exchange.
-
----
-
-## 💡 Interests Beyond Programming
-
-- 🌐 Technology and Entrepreneurship
-- ♟️ Chess and Strategic Thinking
-- ⚽ Football
-- 🏀 Basketball
-- 🌏 International Business and Trade
-- 🗣️ Languages and Cross-Cultural Communication
-- 📚 Continuous Learning and Personal Development
-
----
-
-## 📊 GitHub Statistics
+## 🌐 Languages
 
 \<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=siddikmeo7&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=siddikmeo7\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" />
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=siddikmeo7&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=siddikmeo7\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-\</p>
-
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=siddikmeo7&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=siddikmeo7\&theme=tokyonight\&hide_border=true)" />
+&#x20; \<img src="[https://img.shields.io/badge/Tajik-Native-2E8B57?style=for-the-badge](https://img.shields.io/badge/Tajik-Native-2E8B57?style=for-the-badge)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Russian-C2-4169E1?style=for-the-badge](https://img.shields.io/badge/Russian-C2-4169E1?style=for-the-badge)"/>
+&#x20; \<img src="[https://img.shields.io/badge/English-Advanced-FF8C00?style=for-the-badge](https://img.shields.io/badge/English-Advanced-FF8C00?style=for-the-badge)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Chinese-HSK%204-DC143C?style=for-the-badge](https://img.shields.io/badge/Chinese-HSK%204-DC143C?style=for-the-badge)"/>
 \</p>
 
 ---
 
-## 🤝 Let's Connect
+## 📊 GitHub Analytics
 
-I'm always interested in connecting with developers, entrepreneurs, educators, and people who enjoy building meaningful things.
+\<p align="center">
+&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=siddikmeo7&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=siddikmeo7\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" />
+&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=siddikmeo7&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=siddikmeo7\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+\</p>
 
-Whether it's software development, international business, education, or exchanging ideas, I'm open to meaningful collaborations.
+\<p align="center">
+&#x20; \<img width="75%" src="[https://streak-stats.demolab.com?user=siddikmeo7&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=siddikmeo7\&theme=tokyonight\&hide_border=true)" />
+\</p>
 
-\<p align="center">   \<a href="[https://github.com/siddikmeo7](https://github.com/siddikmeo7)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="mailto\:siddikme2007\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
+### 📈 Contribution Activity
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=siddikmeo7&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=siddikmeo7\&theme=tokyo-night\&hide_border=true\&area=true)" width="100%"/>
+\</p>
+
+### 🏅 GitHub Trophies
+
+\<p align="center">
+&#x20; \<img src="[https://github-profile-trophy.vercel.app/?username=siddikmeo7&theme=tokyonight&no-frame=true&no-bg=true&column=4](https://github-profile-trophy.vercel.app/?username=siddikmeo7\&theme=tokyonight\&no-frame=true\&no-bg=true\&column=4)" width="100%"/>
+\</p>
 
 ---
 
-\<p align="center">   \<b>"Great things are built one line of code, one idea, and one decision at a time."\</b> \</p>
+## 🎯 Currently Exploring
 
-\<p align="center">   ⭐ Thanks for visiting my profile! \</p>
+- Full-Stack Web Development.
+- Java and Object-Oriented Programming.
+- Python and Django.
+- JavaScript and modern frontend development.
+- Database design and API development.
+- Software engineering principles.
+- International entrepreneurship and technology startups.
+
+---
+
+## ♟️ Beyond the Code
+
+- ♟️ Chess and strategic thinking.
+- ⚽ Football.
+- 🏀 Basketball.
+- 🌏 International cultures and communication.
+- 💡 Entrepreneurship and business development.
+- 📚 Continuous learning.
+
+---
+
+## 🤝 Let's Connect!
+
+\<p align="center">   \<a href="[https://github.com/siddikmeo7](https://github.com/siddikmeo7)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github)"/>   \</a>   \<a href="mailto\:siddikme2007\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"/>   \</a> \</p>
+
+\<p align="center">   \<b>Open to learning, collaboration, software development, and international opportunities.\</b> \</p>
+
+---
+
+\<h3 align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Thanks+for+visiting+my+profile!;Keep+Building.+Keep+Learning.+Keep+Growing](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=20\&pause=1000\&color=A78BFA\&center=true\&vCenter=true\&width=650\&lines=Thanks+for+visiting+my+profile!;Keep+Building.+Keep+Learning.+Keep+Growing)."/> \</h3>
+
+\<p align="center">   \<i>"The future belongs to those who build it."\</i> \</p>
+
+\<p align="center">   ⭐ From \<a href="[https://github.com/siddikmeo7](https://github.com/siddikmeo7)">Abubakr Mirzozoda\</a> \</p>
